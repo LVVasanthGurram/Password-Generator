@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/secure-password.png" type="image/x-icon">
+</head>
+<body>
+     <div class="body">
+         <h4 class="heading">Password Generator</h4>
+         <div class="password">
+            <h3 id="gen_pass"></h3>
+            <img src="images/copy.png" alt="" onclick="copy()">
+         </div>
+         <div class="pass_speci">
+            <div class="char_len">
+                <h5>Character Length</h5>
+                <h2 id="length">6</h2>
+            </div>
+            <div class="range"><input type="range" min="6" max="12" value="6" id="range"></div>
+            <div class="checkboxes">
+                <div>
+                    <input type="checkbox" name="uppercase" value="yes" id="upper_check">
+                    <label for="uppercase">Include UpperCase Letters</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="lowercase" value="yes" id="lower_check">
+                    <label for="lowercase">Include LowerCase Letters</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="nums" value="yes" id="nums_check">
+                    <label for="nums">Include Numbers</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="symbs" value="yes" id="symbs_check">
+                    <label for="symbs">Include Symbols</label>
+                </div>
+            </div>
+             
+            <div class="generate"><button onclick="gen_pass()" class="gen_pass">Generate</button></div>
+         </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

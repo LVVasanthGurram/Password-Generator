@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Aclonica&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+    font-family: "Aclonica", sans-serif;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #323232;
+}
+
+.body{
+    width: 30vw;
+    border: 2px solid black;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:2em;
+    border-radius: 2em;
+    padding: 1em;
+}
+
+.heading{
+    color:#5A5A5A;
+    padding: 15% 5% 0% 5%;
+}
+
+.password{
+    width: 90%;
+    background-color: #323232;
+    height: 3em;
+    display: flex;
+    justify-content: space-between;
+    padding: 5%;
+    align-items: center;
+}
+
+.password img{
+    filter: invert(69%) sepia(35%) saturate(714%) hue-rotate(85deg) brightness(96%) contrast(89%);
+    height: 1.5em;
+    cursor: pointer;
+}
+
+.password img:hover{
+    filter: invert(80%) sepia(50%) saturate(814%) hue-rotate(75deg) brightness(100%) contrast(93%);
+}
+
+.password img:active{
+    filter: invert(69%) sepia(35%) saturate(714%) hue-rotate(85deg) brightness(96%) contrast(89%);
+}
+
+.pass_speci{
+    background-color: #323232;
+    width: 90%;
+    margin-bottom: 10%;
+}
+
+.pass_speci .char_len{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5em 0.8em;
+    align-items: center;
+}
+
+.pass_speci .char_len h2{
+    color: #34c859;
+}
+
+.pass_speci h5{
+    padding: 0.5em 0em;
+}
+
+.range, .generate{
+    display: flex;
+    justify-content: center;
+}
+
+.pass_speci .range input{
+    margin: 1em;
+    width: 90%;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    outline: none;
+    background: linear-gradient(90deg,  #34c859 0%, rgb(214, 214, 214) 0%);
+}
+
+.pass_speci .range input::-webkit-slider-runnable-track{
+    height: 8px;
+}
+
+.pass_speci .range input::-webkit-slider-thumb{
+    appearance: none;
+    height: 20px;
+    width: 20px;
+    background: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 100%;
+    margin-top: -7px;
+    /* transition: transform 0.1s ease; */
+}
+
+.gen_pass{
+    margin: 1em ;
+    padding: 0.5em;
+    width: 90%;
+    background-color: #34c859;
+    border: none;
+    color: black;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.gen_pass:hover{
+    background-color: #14e047;
+    font-size: 1.2em;
+}
+
+.checkboxes div{
+    padding: 0.5em;
+    display: flex;
+    align-items: center;
+}
+
+.checkboxes label{
+    padding-left: 0.8em;
+}
+
+.checkboxes input[type = 'checkbox']{
+    appearance: none;
+    height: 1.3em;
+    aspect-ratio: 1;
+    border: 2px solid white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 900;
+}
+
+.checkboxes input[type = 'checkbox']:checked{
+    background-color: #34c859;
+}
+
+.checkboxes input[type = 'checkbox']:checked::after{
+    content: '✓';
+}
