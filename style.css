@@ -91,7 +91,7 @@ body{
     background: transparent;
     cursor: pointer;
     outline: none;
-    background: linear-gradient(90deg,  #34c859 0%, rgb(214, 214, 214) 0%);
+    background: linear-gradient(90deg,  #34c859 25%, rgb(214, 214, 214) 0%);
 }
 
 .pass_speci .range input::-webkit-slider-runnable-track{
